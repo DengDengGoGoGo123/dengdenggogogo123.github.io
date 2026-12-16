@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>仓鼠搬砖 · Hamster Brick Crew · DengDeng</title>
+  <meta name="description" content="仓鼠搬砖 · 倉鼠搬磚 · Hamster Brick Crew — DengDeng">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body data-page="index">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="deng.png" width="48" height="48" alt="">DengDeng</a>
+    <nav>
+      <a aria-current="page" href="index.html" data-t="home">游戏介绍</a>
+      <a href="support.html" data-t="support">技术支持</a>
+      <a href="privacy.html" data-t="privacy">隐私政策</a>
+    </nav>
+    <label class="language">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+      <select aria-label="语言 / 語言 / Language">
+        <option lang="zh-Hans" value="zh-Hans">简体中文</option>
+        <option lang="zh-Hant" value="zh-Hant">繁體中文</option>
+        <option lang="en" value="en">English</option>
+      </select>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </label>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <picture>
+      <source media="(max-width: 740px)" srcset="portrait.jpg">
+      <img src="valley.jpg" alt="" fetchpriority="high">
+    </picture>
+    <div class="wrap">
+      <div class="intro">
+        <div class="genre">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h8c3 0 4.3 2 5 5l1.3 6.5c.6 3.2-2.5 4.3-4.4 2.1L15.6 16H8.4l-2.3 2.6c-1.9 2.2-5 1.1-4.4-2.1L3 10c.7-3 2-5 5-5Z"/><path d="M6 10.5h4M8 8.5v4M15 11.5h.2M18 9.5h.2"/></svg>
+          <span data-t="genre">iPhone 休闲益智游戏</span>
+        </div>
+        <h1><span data-t="title">仓鼠搬砖</span><svg viewBox="0 0 56 54" aria-hidden="true"><path d="M20 2Q23 20 38 22Q23 25 20 42Q17 25 2 22Q17 20 20 2M44 30Q46 40 55 41Q46 43 44 53Q42 43 33 41Q42 40 44 30"/></svg></h1>
+        <p data-t="intro">派出蹬蹬的仓鼠小队，搬走同色砖块。集齐九块拼图，看看藏在方砖里的画！</p>
+        <div class="actions">
+          <button class="primary" id="preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5q0-3 3-1.5l12 7q2 1.5 0 3l-12 7Q6 22 6 19Z" fill="currentColor" stroke="none"/></svg><span data-t="preview">游戏预览</span></button>
+          <a class="contact" href="mailto:dengdenggogogo@126.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg><span data-t="contact">联系开发者</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="themes wrap">
+    <h2><svg viewBox="0 0 32 34" aria-hidden="true"><path d="m25 10-4-7m-5 14L5 12m11 15-8 2"/></svg><span data-t="themes">四大主题，400 关</span><svg viewBox="0 0 32 34" aria-hidden="true"><path d="m25 10-4-7m-5 14L5 12m11 15-8 2"/></svg></h2>
+    <div class="cards">
+      <button data-art="bird"><img src="bird.png" alt=""><span data-t="bird">基础关卡</span></button>
+      <button data-art="tour"><img src="tour.jpg" alt=""><span data-t="tour">环游世界</span></button>
+      <button data-art="sports"><img src="sports.jpg" alt=""><span data-t="sports">体育竞技</span></button>
+      <button data-art="wave"><img src="wave.jpg" alt=""><span data-t="wave">世界名画</span></button>
+    </div>
+    <p data-t="hint">点开主题，对照看看开局的方砖和通关后的原画。</p>
+  </section>
+  <section class="about wrap">
+    <img src="icon.png" width="100" height="100" alt="">
+    <div>
+      <h2 data-t="creative">把喜欢的照片也变成关卡</h2>
+      <p data-t="details">在自由创作里选一张照片，蹬蹬就能搬出你的作品。照片在 iPhone 上处理。全部内置关卡都能离线玩，无需登录，没有广告。</p>
+      <small>iPhone · iOS 17+　 /　 简体中文 · 繁體中文 · English</small>
+    </div>
+  </section>
+</main>
+<dialog id="viewer" aria-labelledby="caption">
+  <form method="dialog"><button class="close" data-label="close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form>
+  <h2 id="caption"></h2>
+  <div class="stage"><img id="frame" alt=""></div>
+  <div class="controls">
+    <button id="previous" data-label="previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+    <span aria-live="polite"></span>
+    <button id="next" data-label="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+  <button id="reveal" class="primary"></button>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 DengDeng</span>
+    <a href="support.html" data-t="support">技术支持</a>
+    <a href="privacy.html" data-t="privacy">隐私政策</a>
+    <a href="mailto:dengdenggogogo@126.com">dengdenggogogo@126.com</a>
+  </div>
+</footer>
+</body>
+</html>
